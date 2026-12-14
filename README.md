@@ -19,4 +19,4 @@ Plataforma de quizzes educacionais gamificados, em equipe. **Prêmio Projeto Des
 - [Projeto PySpark](https://github.com/cmotta000/PROJETO_PYSPARK)
 - [TaskAnalyzer: SDD, IA e test harness](https://github.com/cmotta000/sdd-task-analyzer)
 
-[LinkedIn](https://www.linkedin.com/in/luis-miguel-da-cruz-motta-a01203265)
+[LinkedIn](https://www.linkedin.com/in/lu%C3%ADs-miguel-da-cruz-motta-a01203265)
